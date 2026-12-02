@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ArrowDynamic Paper Aviation</title>
+  <meta name="description" content="Explore the ArrowDynamic fleet of handcrafted paper aircraft.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="ArrowDynamic home">
+      <span class="brand-mark">A<span>↗</span></span>
+      <span><strong>ARROWDYNAMIC</strong><small>PAPER AVIATION</small></span>
+    </a>
+    <nav>
+      <a href="#fleet">The Fleet</a>
+      <a href="#about">About</a>
+      <a class="cart-link" href="#cart">Cart <span id="cart-count">0</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">INDEPENDENT PAPER AIRCRAFT DESIGN</p>
+        <h1>BUILT TO<br><em>TAKE FLIGHT.</em></h1>
+        <p class="hero-text">Discover a fleet of paper aircraft, from fast folded designs to detailed glue-assembled models.</p>
+        <a class="button button-light" href="#fleet">EXPLORE THE FLEET <span>↗</span></a>
+      </div>
+      <div class="hero-art" aria-label="Stylized paper jet illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="jet-shape"><span></span></div>
+        <div class="hero-stamp">AD<br><b>01</b></div>
+        <p class="hero-art-caption">PAPER AVIATION / FLIGHT SERIES 01</p>
+      </div>
+    </section>
+
+    <section class="ticker"><span>DESIGN</span> ✦ <span>FOLD</span> ✦ <span>ASSEMBLE</span> ✦ <span>FLY</span> ✦ <span>DESIGN</span> ✦ <span>FOLD</span> ✦ <span>ASSEMBLE</span> ✦ <span>FLY</span></section>
+
+    <section class="fleet section" id="fleet">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE HANGAR / 001</p><h2>Explore the fleet<span>.</span></h2></div>
+        <p class="section-note">Choose your next aircraft.<br>New designs coming soon.</p>
+      </div>
+      <div class="filters" aria-label="Filter aircraft">
+        <button class="filter active" data-filter="All">All aircraft</button>
+        <button class="filter" data-filter="Fighter">Fighters</button>
+        <button class="filter" data-filter="Glider">Gliders</button>
+        <button class="filter" data-filter="Experimental">Experimental</button>
+      </div>
+      <div class="product-grid" id="products"></div>
+      <p class="demo-note">Sample aircraft and prices are placeholders. Replace them with your real models, photos, and prices before opening the store.</p>
+    </section>
+
+    <section class="manifesto section" id="about">
+      <div class="manifesto-number">AD / 2026</div>
+      <div><p class="eyebrow">OUR MISSION</p><h2>Small materials.<br><em>Big ideas.</em></h2></div>
+      <p>ArrowDynamic Paper Aviation is a home for creative aircraft design. Our collection can include folded, glue-assembled, and hybrid paper models. Every aircraft deserves its own place in the hangar.</p>
+    </section>
+
+    <section class="cart-section section" id="cart">
+      <div class="section-heading">
+        <div><p class="eyebrow">YOUR SELECTION</p><h2>Flight cart<span>.</span></h2></div>
+        <button class="text-button" id="clear-cart">Clear cart ×</button>
+      </div>
+      <div id="cart-items" class="cart-items"><p class="empty-cart">Your hangar is empty. Add an aircraft to get started.</p></div>
+      <div class="cart-bottom">
+        <div><span class="muted">Subtotal</span><strong id="cart-total">$0.00</strong></div>
+        <button class="button button-dark" id="paypal-checkout">CHECK OUT WITH PAYPAL <span>↗</span></button>
+      </div>
+      <p class="checkout-note">PayPal checkout will be activated after your PayPal Business account and payment setup are connected. No card details are collected on this website.</p>
+      <p id="checkout-message" class="checkout-message" role="status"></p>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">A<span>↗</span></span><span><strong>ARROWDYNAMIC</strong><small>PAPER AVIATION</small></span></a><p>ENGINEERED BY IMAGINATION. BUILT ON PAPER.</p><small>© 2026 ArrowDynamic Paper Aviation</small></footer>
+  <script src="app.js"></script>
+</body>
+</html>
